@@ -23,5 +23,17 @@
         "E0:4E:5B:34:36:32:12:F6:84:07:7F:30:8C:1C:1C:0D:C9:E8:93:1F:5A:F6:65:18:CF:53:D4:0E:81:C3:73:FA"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.priyatechlabs.synapse",
+      "sha256_cert_fingerprints": [
+        "F5:6D:63:9B:9F:A2:91:B0:D4:1A:CF:1B:E6:BC:AB:9C:99:CE:32:E8:EF:55:F8:A3:E1:2D:53:40:5F:A6:65:2B"
+      ]
+    }
   }
 ]
