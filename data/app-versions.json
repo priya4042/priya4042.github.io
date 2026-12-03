@@ -415,6 +415,11 @@
       "version": "1.0.0",
       "build": 1,
       "url": "https://priya4042.github.io/apps/gamivox.html"
+    },
+    "voicebox": {
+      "version": "1.0.1",
+      "build": 2002,
+      "url": "https://priya4042.github.io/apps/voicebox.html"
     }
   }
 }
